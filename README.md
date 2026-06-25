@@ -17,6 +17,7 @@
 | # | 실험 | 설명 |
 |---|------|------|
 | 01 | [픽셀 셔플 (MLP vs CNN)](01_pixel_shuffle_mlp_vs_cnn/README.md) | 고정 픽셀 셔플이 MLP와 CNN에 주는 영향 비교 (MNIST) |
+| 02 | [배치 사이즈와 2의 제곱](02_batch_size_pow2/README.md) | 배치 사이즈를 2의 제곱으로 잡는 이유를 처리량으로 검증 (MNIST) |
 
 ---
 
