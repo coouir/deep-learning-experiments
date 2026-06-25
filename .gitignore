@@ -19,6 +19,7 @@ data/
 *.npz
 
 # Logs & experiment outputs
+results/
 runs/
 logs/
 wandb/
