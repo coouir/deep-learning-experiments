@@ -20,6 +20,7 @@
 | 02 | [배치 사이즈와 2의 제곱](02_batch_size_pow2/README.md) | 배치 사이즈를 2의 제곱으로 잡는 이유를 처리량으로 검증 (MNIST) |
 | 03 | [Dropout과 오토인코더](03_dropout_autoencoder/README.md) | 오토인코더에서 Dropout의 과적합 억제 효과 검증 (MNIST) |
 | 04 | [Degradation과 ResNet](04_degradation_resnet/README.md) | 깊은 plain 망의 degradation·gradient 분석, residual의 해결과 그 이유를 loss landscape로 시각화 (CIFAR-10) |
+| 05 | [CNN Feature Map 시각화](05_cnn_feature_maps/README.md) | 3-conv CNN의 층별 feature map과 최종 층 합산 반응 맵 시각화 (CIFAR-10) |
 
 ---
 
