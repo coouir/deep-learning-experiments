@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+# torch 2.2 wheels are built against the numpy 1.x ABI; with numpy>=2 installed,
+# torch.from_numpy (and anything else crossing the bridge) raises
+# "RuntimeError: Numpy is not available". src/data.py avoids the bridge, but
+# torchvision and matplotlib still want a compatible numpy.
+numpy<2
+matplotlib>=3.6
